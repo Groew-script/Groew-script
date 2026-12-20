@@ -25,7 +25,9 @@
 
 ###
 
-<p data-importer="text" align="left">Técnico de Informática e Desenvolvedor Front-End em Luanda, Angola, com o objectivo de me tornar Full Stack Developer. Estudo Engenharia Informática na UCAN.<br><br>Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação.<br><br>🌐 Portfólio: work-portfolio-kappa-tawny.vercel.app</p>
+<p data-importer="text" align="left">Técnico de Informática e Desenvolvedor Front-End em Luanda, Angola, com o objectivo de me tornar Full Stack Developer. Estudo Engenharia Informática na UCAN.<br><br>Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação.<br><br></p>
+
+🌐 ** Portfólio: work-portfolio-kappa-tawny.vercel.app
 
 ###
 
