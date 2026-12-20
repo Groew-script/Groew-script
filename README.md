@@ -34,5 +34,4 @@ Estudo Engenharia Informática na UCAN.
 ## 📫 Contacto
 
 - Email: williammateta.dev@gmail.com
-- Portfólio: https://work-portfolio-kappa-tawny.vercel.app/
-- LinkedIn: (cole aqui o link do seu perfil)
+- LinkedIn: https://www.linkedin.com/in/william-muanza/
