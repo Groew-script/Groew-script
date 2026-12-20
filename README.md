@@ -22,7 +22,6 @@ Estudo Engenharia Informática na UCAN.
 ## 🚀 Projectos em destaque
 
 - 🤖 **Veltron**: assistente pessoal inteligente em Node.js e Express, integrado com a API do Google Gemini
-- 🏘️ **Djumbai**: plataforma cívica onde moradores registam problemas dos bairros (PHP e MySQL)
 - 📚 **Pandora**: sistema de gestão de biblioteca 100% offline
 - 🎓 **House Edu**: plataforma de streaming educacional
 
