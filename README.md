@@ -1,4 +1,4 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is William Muanza
+Olá ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) meu nome é  William Muanza
 =======================================================================================================================================
 
 Desenvolvedor web
@@ -8,11 +8,11 @@ Técnico de Informática e Desenvolvedor Front-End em Luanda, Angola, com o obje
 
 Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação.
 
-* 🌍  I'm based in me dedicar ao Front-End (HTML5, CSS3, JavaScript e React), com o objetivo e a rota traçada para me tornar um Full Stack Developer completo.
-* 🖥️  See my portfolio at [William Mateta · Front-End Developer](http://work-portfolio-kappa-tawny.vercel.app)
-* ✉️  You can contact me at [mistrbug@gmail.com](mailto:mistrbug@gmail.com)
-* 🧠  I'm currently learning - Aprofundar React e componentização - Estudar lógica de programação, PHP e Java - Evoluir os meus projectos rumo a Full Stack
-* 💬  Ask me about Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação
+* 🌍   Estou baseado em mim dedicar ao Front-End (HTML5, CSS3, JavaScript e React), com o objetivo e a rota traçada para me tornar um Full Stack Developer completo.
+* 🖥️  Veja meu portfólio em [William Mateta · Front-End Developer](http://work-portfolio-kappa-tawny.vercel.app)
+* ✉️ Você pode me contatar em [mistrbug@gmail.com](mailto:mistrbug@gmail.com)
+* 🧠  Estou aprendendo  - Aprofundar React e componentização - Estudar lógica de programação, PHP e Java - Evoluir os meus projectos rumo a Full Stack
+* 💬  Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação
 
 <p align="left">
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a>
