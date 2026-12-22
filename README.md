@@ -10,7 +10,7 @@ Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procu
 
 * 🌍   Estou baseado em mim dedicar ao Front-End (HTML5, CSS3, JavaScript e React), com o objetivo e a rota traçada para me tornar um Full Stack Developer completo.
 * 🖥️  Veja meu portfólio em [William Mateta · Front-End Developer](http://work-portfolio-kappa-tawny.vercel.app)
-* ✉️ Você pode me contatar em [mistrbug@gmail.com](mailto:williammateta.dev@gmail.com)
+* ✉️ Você pode me contatar em [williammateta.dev@gmail.com](mailto:williammateta.dev@gmail.com)
 * 🧠  Estou aprendendo  - Aprofundar React e componentização - Estudar lógica de programação, PHP e Java - Evoluir os meus projectos rumo a Full Stack
 * 💬  Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação
 
