@@ -10,10 +10,6 @@
 
 <br /><br />
 
-<img src="./programador.gif" width="220" alt="Programador a escrever código" />
-
-
-<br />
 
 <img src="./programador.gif" width="360" alt="Programador a escrever código" />
 
