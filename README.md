@@ -1,39 +1,103 @@
-Olá ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) meu nome é  William Muanza
-=======================================================================================================================================
+<div align="center">
 
-Desenvolvedor web
------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b3e,100:0891b2&height=110&section=header" width="100%" alt="" />
 
-Técnico de Informática e Desenvolvedor Front-End em Luanda, Angola, com o objectivo de me tornar Full Stack Developer. Estudo Engenharia Informática na UCAN.
+### フロントエンド開発者
 
-Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação.
+**Olá, o meu nome é William Mateta!**
 
-* 🌍   Estou baseado em mim dedicar ao Front-End (HTML5, CSS3, JavaScript e React), com o objetivo e a rota traçada para me tornar um Full Stack Developer completo.
-* 🖥️  Veja meu portfólio em [William Mateta · Front-End Developer](http://work-portfolio-kappa-tawny.vercel.app)
-* ✉️ Você pode me contatar em [williammateta.dev@gmail.com](mailto:williammateta.dev@gmail.com)
-* 🧠  Estou aprendendo  - Aprofundar React e componentização - Estudar lógica de programação, PHP e Java - Evoluir os meus projectos rumo a Full Stack
-* 💬  Tenho facilidade de aprendizagem, boa comunicação e espírito de equipa. Procuro uma oportunidade para crescer profissionalmente na área tecnológica, aplicando os meus conhecimentos com dedicação
+<img src="https://komarev.com/ghpvc/?username=Groew-script&label=VISITAS+AO+PERFIL&color=0891b2&style=flat-square" alt="Visitas ao perfil" />
 
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a>
-</p>
+<br /><br />
 
-### Socials
+<img src="./programador.gif" width="220" alt="Programador a escrever código" />
 
-<p align="left"> <a href="https://www.github.com/Groew-script" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/william-mateta" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-<a href="https://www.github.com/Groew-script" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/Groew-script?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 
-<b>My GitHub Stats</b>
+<br />
 
-<a href="http://www.github.com/Groew-script"><img src="https://github-readme-stats.vercel.app/api?username=Groew-script&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Groew-script's GitHub stats" /></a>
+<img src="./programador.gif" width="360" alt="Programador a escrever código" />
 
-<a href="http://www.github.com/Groew-script"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Groew-script&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<br />
 
-<b>Top Repositories</b>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=500&lines=Sou+Desenvolvedor+Front-End;Sou+de+Luanda%2C+Angola;A+caminho+de+Full+Stack;Bem-vindo+ao+meu+perfil!" alt="Desenvolvedor Front-End de Luanda, Angola, a caminho de Full Stack" />
 
-<div width="100%" align="center"><a href="https://github.com/Groew-script/Veltron" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Groew-script&repo=Veltron&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+</div>
 
-<br /><br /><br /><br /><br />
+<details>
+<summary align="center"><b>Mais informações</b></summary>
 
-<div width="100%" align="center"><a href="https://github.com/Groew-script/Pandora" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Groew-script&repo=Pandora&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
+<div align="center">
+
+<br />
+
+Técnico de Informática e estudante de Engenharia Informática na **UCAN**.<br />
+A aprofundar **React** e a estudar **lógica de programação**, **PHP** e **Java**.<br />
+**Procuro uma oportunidade** para crescer na área tecnológica.
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Groew-script&theme=github_dark" alt="Estatísticas" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Groew-script&theme=github_dark" alt="Linguagens por repositório" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Groew-script&theme=github_dark&utcOffset=1" alt="Horas de commits" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Groew-script&theme=github_dark" alt="Contribuições" />
+
+<img src="https://streak-stats.demolab.com/?user=Groew-script&theme=github-dark-blue&hide_border=true" alt="Sequência de contribuições" />
+
+<br /><br />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,php,java,mysql,git,github,vscode,sublime" alt="HTML, CSS, JavaScript, React, PHP, Java, MySQL, Git, GitHub, VS Code e Sublime Text" />
+
+</div>
+
+### 📂 Projectos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🤖 Veltron</h3>
+<p align="center"><i>Assistente pessoal com IA</i></p>
+<p>Assistente de segurança, engenharia e estudo, com versão desktop e web local, voz offline e cofre seguro.</p>
+<p align="center"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" /> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" /></p>
+<p align="center"><a href="https://work-portfolio-kappa-tawny.vercel.app/project/projeto-veltron.html"><b>Ver detalhes →</b></a> &nbsp;·&nbsp; <a href="https://github.com/Groew-script/Veltron">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🏘️ Djumbai</h3>
+<p align="center"><i>Plataforma cívica digital</i></p>
+<p>Os moradores registam problemas do bairro, como buracos, cortes de água e lixo, e acompanham a resolução.</p>
+<p align="center"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></p>
+<p align="center"><a href="https://work-portfolio-kappa-tawny.vercel.app/project/projeto-djumbai.html"><b>Ver detalhes →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">📚 Pandora</h3>
+<p align="center"><i>Gestão de biblioteca offline</i></p>
+<p>Controlo de livros, leitores e empréstimos, sem depender de ligação à internet.</p>
+<p align="center"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></p>
+<p align="center"><a href="https://work-portfolio-kappa-tawny.vercel.app/project/projeto-pandora.html"><b>Ver detalhes →</b></a> &nbsp;·&nbsp; <a href="https://github.com/Groew-script/Pandora">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🎓 House Edu</h3>
+<p align="center"><i>Streaming educacional</i></p>
+<p>Plataforma de aulas e conteúdos pedagógicos, com registo de alunos e navegação focada na aprendizagem.</p>
+<p align="center"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /></p>
+<p align="center"><a href="https://work-portfolio-kappa-tawny.vercel.app/project/projeto-house-edu.html"><b>Ver detalhes →</b></a></p>
+</td>
+</tr>
+</table>
+
+</details>
+
+<div align="center">
+
+<br />
+
+<a href="mailto:williammateta.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1b3e?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/william-mateta"><img src="https://img.shields.io/badge/LinkedIn-0d1b3e?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
+<a href="https://wa.me/244932651805"><img src="https://img.shields.io/badge/WhatsApp-0d1b3e?style=for-the-badge&logo=whatsapp&logoColor=22d3ee" alt="WhatsApp" /></a>
+<a href="https://work-portfolio-kappa-tawny.vercel.app"><img src="https://img.shields.io/badge/Portfólio-0d1b3e?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfólio" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b3e,100:0891b2&height=110&section=footer" width="100%" alt="" />
+
+</div>
